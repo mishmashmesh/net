@@ -1,13 +1,13 @@
-# Default owner until area maintainers are appointed.
+# Default owner: the mishmashmesh maintainers team, until area maintainers are appointed.
 # Every pull request needs approval from a human code owner (see AI_POLICY.md).
-*                   @porczynski
-/docs/              @porczynski
-/agent/             @porczynski
-/drivers/           @porczynski
-/image/             @porczynski
-/openwrt-feed/      @porczynski
-/mesh/              @porczynski
-/rns/               @porczynski
-/services/          @porczynski
-/AI_POLICY.md       @porczynski
-/.github/           @porczynski
+*                   @mishmashmesh/maintainers
+/docs/              @mishmashmesh/maintainers
+/agent/             @mishmashmesh/maintainers
+/drivers/           @mishmashmesh/maintainers
+/image/             @mishmashmesh/maintainers
+/openwrt-feed/      @mishmashmesh/maintainers
+/mesh/              @mishmashmesh/maintainers
+/rns/               @mishmashmesh/maintainers
+/services/          @mishmashmesh/maintainers
+/AI_POLICY.md       @mishmashmesh/maintainers
+/.github/           @mishmashmesh/maintainers
